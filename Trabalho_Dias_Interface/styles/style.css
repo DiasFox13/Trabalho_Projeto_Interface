@@ -1,0 +1,71 @@
+@font-face {
+    font-family: 'DM_Sans';
+    src: url('../fonts/DM_Sans/DMSans-Italic-VariableFont_opsz\,wght.ttf'); 
+}
+
+body {
+    background-image: url('../images/wallpaperPage1.jpg'); 
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #000; 
+    
+    color: white;
+    font-family: 'DM_Sans', sans-serif;
+    margin: 20px;
+}
+nav {
+    background-color: black;
+    border-bottom: 2px solid #555;
+}
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    justify-content: center;
+}
+.menu li {
+    position: relative; 
+}
+.menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+}
+.menu li a:hover {
+    background-color: white;
+    color: black;
+}
+.menu li ul {
+    display: none;
+    position: absolute;
+    background-color: black;
+    list-style: none;
+    padding: 0;
+    min-width: 200px;
+    border: 1px solid white;
+}
+.menu li:hover ul {
+    display: block;
+}
+.menu li ul li a {
+    padding: 10px;
+}
+input, textarea, select {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+input[type="submit"], input[type="reset"] {
+    cursor: pointer;
+    background-color: #444;
+    color: white;
+    border: 1px solid white;
+    padding: 10px;
+}
+fieldset {
+    border: 1px solid #555;
+    background-color: rgba(0, 0, 0, 0.7); 
+}

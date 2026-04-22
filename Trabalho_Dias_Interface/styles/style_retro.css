@@ -1,0 +1,34 @@
+@font-face {
+    font-family: 'Workbench';
+    src: url('../fonts/Workbench/Workbench-Regular-VariableFont_BLED\,SCAN.ttf'); 
+}
+body {
+    background-color: black; 
+    color: #ffff00; 
+    font-family: 'Workbench', monospace;
+    margin: 30px;
+    border: 2px solid #333; 
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    border-bottom: 1px solid #ffff00;
+    padding-bottom: 10px;
+}
+a {
+    color: #ffff00;
+    text-decoration: none;
+}
+a:hover {
+    background-color: #ffff00;
+    color: black; 
+}
+table {
+    border: 1px solid #ffff00;
+    width: 100%;
+}
+th, td {
+    border: 1px solid #444;
+    padding: 10px;
+    text-align: left;
+}

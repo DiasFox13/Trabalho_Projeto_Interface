@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../icons/iconPlanetYellow.svg"/>
+    <title>Alistamento Helldiver</title>
+    <link rel="stylesheet" type="text/css" href="../styles/style.css"/>
+</head>
+<body>
+
+    <form action="envio.sql" method="post">
+
+        <p>Escute o hino da Super Terra para ter mais inspiração em seu alistamento</p>
+        <audio controls>
+            <source src="../audios/HinoSuperTerra.mp3" type="audio/mp3">
+            Seu navegador não suporta áudios.
+        </audio>
+
+    <br />
+        
+        <fieldset>
+            <legend align="center" id="topoAlistamento">Alistamento de Helldiver</legend>
+            
+    <br />
+
+            <label>Nome: 
+                <input type="text" name="nome_recruta" placeholder="Digite seu nome"/>
+            </label>
+
+    <br />
+    <br />
+
+            <label>Possui mais de 18 anos?</label>
+    <br />
+            <input type="radio" name="maioridade" value="sim"/> Sim
+            <input type="radio" name="maioridade" value="nao"/> Não
+
+    <br />
+    <br />
+
+            <label>Precisa de prótese de combate?</label>
+    <br />
+            <input type="radio" name="protese" value="sim"/> Sim
+            <input type="radio" name="protese" value="nao"/> Não
+
+    <br />
+    <br />
+
+            <label>
+                <input type="checkbox" name="termos_guerra" required/> Aceito todos os termos da super terra
+            </label>
+
+    <br />
+    <br />
+
+            <input type="submit" value="Alistar-se"/>
+            <input type="reset" value="Limpar"/>
+
+        </fieldset>
+
+    </form>
+
+<br />
+
+    <p><a href="#topoAlistamento">Volte para o topo da lista</a></p>
+
+<br />
+
+    <a href="../index.html">Voltar para a página inicial</a>
+
+</body>
+</html>

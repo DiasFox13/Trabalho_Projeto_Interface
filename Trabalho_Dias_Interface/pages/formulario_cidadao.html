@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../icons/iconPlanetYellow.svg"/>
+    <title>Cadastro do Super Cidadão</title>
+    <link rel="stylesheet" type="text/css" href="../styles/style.css"/>
+</head>
+<body>
+
+    <h1 id="topoForm">Formulário de cadastro do Super Cidadão</h1>
+
+    <a href="../index.html">Voltar à página inicial</a>
+
+<br />
+<br />
+<br />
+
+    <form action="arquivo.sql" method="post">
+        
+        <p>Nome do cidadão: <input type="text" name="nome" placeholder="Digite seu nome corretamente" size="60"/></p>
+
+        <p>Data de nascimento: <input type="date" name="nascimento"/></p>
+
+        <p>Nº de contato: <input type="tel" name="contato" placeholder="00 000000000" maxlength="12"/></p>
+
+        <p>Endereço digital intergalático: <input type="email" name="email" placeholder="nome@superterra.space"/></p>
+
+        <p>Super Senha: <input type="password" name="senha"/></p>
+
+        <p>Idade: <input type="number" name="idade" placeholder="00" max="99"/></p>
+
+        <p>Casado(a): 
+            <input type="radio" name="casado" value="sim"/> sim
+            <input type="radio" name="casado" value="nao"/> não
+        </p>
+
+        <p>Autorizado a ter filhos: 
+            <input type="radio" name="autoFilhos" value="sim"/> sim
+            <input type="radio" name="autoFilhos" value="nao"/> não
+        </p>
+
+        <p>Planeta de origem: 
+            <select name="planeta">
+                <option value=""></option>
+                <option value="super_terra">Super Terra</option>
+                <option value="outro">Outro planeta</option>
+            </select>
+        </p>
+
+        <p>Diga sua opinião sobre nosso governo:
+            <br />
+            <textarea name="opiniao" rows="10" cols="30" placeholder="ATENÇÃO o que é escrito aqui é vigiado pelo Ministério da Verdade."></textarea>
+        </p>
+
+        <p><input type="checkbox" name="politica" required/> Aceito a política da Super Terra</p>
+
+    <br />
+
+        <input type="reset" name="reset" value="Resetar"/>
+        <input type="submit" name="submit" value="Enviar Dados"/>
+
+    </form>
+
+<br />
+<hr />
+    <p><a href="#topoForm">Voltar ao topo do formulário</a></p>
+
+</body>
+</html>
